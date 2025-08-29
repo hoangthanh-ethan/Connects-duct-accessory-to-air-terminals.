@@ -1,0 +1,12 @@
+D:\Revit\Add-In\DuctProject\Forsubmit\UltisProject\bin\Debug\UltisProject.dll
+D:\Revit\Add-In\DuctProject\Forsubmit\UltisProject\bin\Debug\UltisProject.pdb
+D:\Revit\Add-In\DuctProject\Forsubmit\UltisProject\obj\Debug\DuctConnection.csproj.AssemblyReference.cache
+D:\Revit\Add-In\DuctProject\Forsubmit\UltisProject\obj\Debug\DuctConnection.csproj.CoreCompileInputs.cache
+D:\Revit\Add-In\DuctProject\Forsubmit\UltisProject\obj\Debug\UltisProject.dll
+D:\Revit\Add-In\DuctProject\Forsubmit\UltisProject\obj\Debug\UltisProject.pdb
+D:\Revit\Add-In\DuctProject\Forsubmit\DuctConnection\obj\Debug\DuctConnection.csproj.AssemblyReference.cache
+D:\Revit\Add-In\DuctProject\Forsubmit\DuctConnection\obj\Debug\DuctConnection.csproj.CoreCompileInputs.cache
+D:\Revit\Add-In\DuctProject\Forsubmit\DuctConnection\bin\Debug\DuctConnection.dll
+D:\Revit\Add-In\DuctProject\Forsubmit\DuctConnection\bin\Debug\DuctConnection.pdb
+D:\Revit\Add-In\DuctProject\Forsubmit\DuctConnection\obj\Debug\DuctConnection.dll
+D:\Revit\Add-In\DuctProject\Forsubmit\DuctConnection\obj\Debug\DuctConnection.pdb
